@@ -192,5 +192,6 @@ A IA acelerou significativamente o aprendizado de Python, mas o principal difere
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **[Andre Luiz Me](https://www.linkedin.com/in/andreluizme/)**
+Desenvolvido por **[Andre Luiz Me](https://www.linkedin.com/in/andreluizme/)**.
+
 Projeto educacional [CI&T](https://ciandt.com/br/pt-br/home) em parceria com a [DIO](https://web.dio.me/track/ci-t-do-prompt-ao-agente) para portfólio e evolução profissional.
